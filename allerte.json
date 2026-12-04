@@ -22,20 +22,6 @@
  "meteoalarm": [
   {
    "tipo": "Fog",
-   "evento": "Arancione Nebbia Allerta",
-   "livello": 2,
-   "inizio": "2026-12-06T01:00:00+01:00",
-   "fine": "2026-12-06T07:59:00+01:00"
-  },
-  {
-   "tipo": "Fog",
-   "evento": "Arancione Nebbia Allerta",
-   "livello": 2,
-   "inizio": "2026-12-06T18:00:00+01:00",
-   "fine": "2026-12-06T23:59:00+01:00"
-  },
-  {
-   "tipo": "Fog",
    "evento": "Giallo Nebbia Allerta",
    "livello": 1,
    "inizio": "2026-12-04T18:00:00+01:00",
@@ -46,7 +32,7 @@
    "evento": "Giallo Nebbia Allerta",
    "livello": 1,
    "inizio": "2026-12-05T18:00:00+01:00",
-   "fine": "2026-12-06T00:59:00+01:00"
+   "fine": "2026-12-06T07:59:00+01:00"
   }
  ]
 }

@@ -19,13 +19,5 @@
    }
   ]
  },
- "meteoalarm": [
-  {
-   "tipo": "Fog",
-   "evento": "Giallo Nebbia Allerta",
-   "livello": 1,
-   "inizio": "2026-12-09T01:00:00+01:00",
-   "fine": "2026-12-09T06:59:00+01:00"
-  }
- ]
+ "meteoalarm": []
 }

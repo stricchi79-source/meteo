@@ -19,5 +19,27 @@
    }
   ]
  },
- "meteoalarm": []
+ "meteoalarm": [
+  {
+   "tipo": "Fog",
+   "evento": "Giallo Nebbia Allerta",
+   "livello": 1,
+   "inizio": "2026-12-09T19:00:00+01:00",
+   "fine": "2026-12-10T06:59:00+01:00"
+  },
+  {
+   "tipo": "Fog",
+   "evento": "Giallo Nebbia Allerta",
+   "livello": 1,
+   "inizio": "2026-12-10T19:00:00+01:00",
+   "fine": "2026-12-11T06:59:00+01:00"
+  },
+  {
+   "tipo": "Fog",
+   "evento": "Giallo Nebbia Allerta",
+   "livello": 1,
+   "inizio": "2026-12-11T19:00:00+01:00",
+   "fine": "2026-12-11T23:59:00+01:00"
+  }
+ ]
 }

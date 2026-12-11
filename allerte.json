@@ -3,16 +3,16 @@
  "fonti": "Protezione Civile (Bollettino di criticità) · MeteoAlarm · CC BY 4.0",
  "protezione_civile": {
   "zona": "Belbo e Bormida",
-  "bollettino": "Bollettino del 10 dicembre 2026 ore 13:48",
+  "bollettino": "Bollettino del 11 dicembre 2026 ore 14:54",
   "giorni": [
    {
-    "data": "2026-12-10",
+    "data": "2026-12-11",
     "idrogeologico": 0,
     "idraulico": 0,
     "temporali": 0
    },
    {
-    "data": "2026-12-11",
+    "data": "2026-12-12",
     "idrogeologico": 0,
     "idraulico": 0,
     "temporali": 0
@@ -21,25 +21,11 @@
  },
  "meteoalarm": [
   {
-   "tipo": "Fog",
-   "evento": "Giallo Nebbia Allerta",
+   "tipo": "Wind",
+   "evento": "Giallo Vento Allerta",
    "livello": 1,
-   "inizio": "2026-12-10T19:00:00+01:00",
-   "fine": "2026-12-11T10:59:00+01:00"
-  },
-  {
-   "tipo": "Fog",
-   "evento": "Giallo Nebbia Allerta",
-   "livello": 1,
-   "inizio": "2026-12-11T19:00:00+01:00",
-   "fine": "2026-12-12T10:59:00+01:00"
-  },
-  {
-   "tipo": "Fog",
-   "evento": "Giallo Nebbia Allerta",
-   "livello": 1,
-   "inizio": "2026-12-12T19:00:00+01:00",
-   "fine": "2026-12-12T23:59:00+01:00"
+   "inizio": "2026-12-11T10:00:00+01:00",
+   "fine": "2026-12-12T00:59:00+01:00"
   }
  ]
 }

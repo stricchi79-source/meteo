@@ -19,13 +19,5 @@
    }
   ]
  },
- "meteoalarm": [
-  {
-   "tipo": "Wind",
-   "evento": "Giallo Vento Allerta",
-   "livello": 1,
-   "inizio": "2026-12-11T10:00:00+01:00",
-   "fine": "2026-12-12T00:59:00+01:00"
-  }
- ]
+ "meteoalarm": []
 }

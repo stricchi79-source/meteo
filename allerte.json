@@ -3,17 +3,17 @@
  "fonti": "Protezione Civile (Bollettino di criticità) · MeteoAlarm · CC BY 4.0",
  "protezione_civile": {
   "zona": "Belbo e Bormida",
-  "bollettino": "Bollettino del 16 dicembre 2026 ore 14:08",
+  "bollettino": "Bollettino del 17 dicembre 2026 ore 14:21",
   "giorni": [
    {
-    "data": "2026-12-16",
+    "data": "2026-12-17",
     "idrogeologico": 0,
     "idraulico": 0,
     "temporali": 0
    },
    {
-    "data": "2026-12-17",
-    "idrogeologico": 0,
+    "data": "2026-12-18",
+    "idrogeologico": 1,
     "idraulico": 0,
     "temporali": 0
    }
@@ -24,15 +24,8 @@
    "tipo": "Rain",
    "evento": "Giallo Pioggia Allerta",
    "livello": 1,
-   "inizio": "2026-12-17T13:00:00+01:00",
+   "inizio": "2026-12-17T10:00:00+01:00",
    "fine": "2026-12-18T00:59:00+01:00"
-  },
-  {
-   "tipo": "Snow-ice",
-   "evento": "Giallo Neve-ghiaccio Allerta",
-   "livello": 1,
-   "inizio": "2026-12-18T01:00:00+01:00",
-   "fine": "2026-12-18T19:59:00+01:00"
   },
   {
    "tipo": "Rain",
@@ -40,6 +33,27 @@
    "livello": 1,
    "inizio": "2026-12-18T01:00:00+01:00",
    "fine": "2026-12-18T06:59:00+01:00"
+  },
+  {
+   "tipo": "Rain",
+   "evento": "Giallo Pioggia Allerta",
+   "livello": 1,
+   "inizio": "2026-12-18T01:00:00+01:00",
+   "fine": "2026-12-18T18:59:00+01:00"
+  },
+  {
+   "tipo": "Snow-ice",
+   "evento": "Giallo Neve-ghiaccio Allerta",
+   "livello": 1,
+   "inizio": "2026-12-18T01:00:00+01:00",
+   "fine": "2026-12-19T00:59:00+01:00"
+  },
+  {
+   "tipo": "Snow-ice",
+   "evento": "Giallo Neve-ghiaccio Allerta",
+   "livello": 1,
+   "inizio": "2026-12-19T13:00:00+01:00",
+   "fine": "2026-12-19T23:59:00+01:00"
   }
  ]
 }

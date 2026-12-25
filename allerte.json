@@ -21,13 +21,6 @@
  },
  "meteoalarm": [
   {
-   "tipo": "Wind",
-   "evento": "Giallo Vento Allerta",
-   "livello": 1,
-   "inizio": "2026-12-25T09:00:00+01:00",
-   "fine": "2026-12-25T18:59:00+01:00"
-  },
-  {
    "tipo": "Fog",
    "evento": "Giallo Nebbia Allerta",
    "livello": 1,

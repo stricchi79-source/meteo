@@ -21,39 +21,32 @@
  },
  "meteoalarm": [
   {
-   "tipo": "Fog",
-   "evento": "Giallo Nebbia Allerta",
-   "livello": 1,
-   "inizio": "2026-12-27T01:00:00+01:00",
-   "fine": "2026-12-27T09:59:00+01:00"
-  },
-  {
    "tipo": "Wind",
    "evento": "Giallo Vento Allerta",
    "livello": 1,
-   "inizio": "2026-12-27T07:00:00+01:00",
-   "fine": "2026-12-27T19:59:00+01:00"
-  },
-  {
-   "tipo": "Wind",
-   "evento": "Giallo Vento Allerta",
-   "livello": 1,
-   "inizio": "2026-12-27T20:00:00+01:00",
-   "fine": "2026-12-28T00:59:00+01:00"
+   "inizio": "2026-12-27T09:00:00+01:00",
+   "fine": "2026-12-27T18:59:00+01:00"
   },
   {
    "tipo": "Fog",
    "evento": "Giallo Nebbia Allerta",
    "livello": 1,
-   "inizio": "2026-12-28T01:00:00+01:00",
-   "fine": "2026-12-28T09:59:00+01:00"
+   "inizio": "2026-12-27T19:00:00+01:00",
+   "fine": "2026-12-28T10:59:00+01:00"
   },
   {
    "tipo": "Fog",
    "evento": "Giallo Nebbia Allerta",
    "livello": 1,
    "inizio": "2026-12-28T19:00:00+01:00",
-   "fine": "2026-12-28T23:59:00+01:00"
+   "fine": "2026-12-29T10:59:00+01:00"
+  },
+  {
+   "tipo": "Fog",
+   "evento": "Giallo Nebbia Allerta",
+   "livello": 1,
+   "inizio": "2026-12-29T19:00:00+01:00",
+   "fine": "2026-12-29T23:59:00+01:00"
   }
  ]
 }

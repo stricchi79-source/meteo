@@ -3,16 +3,16 @@
  "fonti": "Protezione Civile (Bollettino di criticità) · MeteoAlarm · CC BY 4.0",
  "protezione_civile": {
   "zona": "Belbo e Bormida",
-  "bollettino": "Bollettino del 29 dicembre 2026 ore 14:01",
+  "bollettino": "Bollettino del 30 dicembre 2026 ore 14:13",
   "giorni": [
    {
-    "data": "2026-12-29",
+    "data": "2026-12-30",
     "idrogeologico": 0,
     "idraulico": 0,
     "temporali": 0
    },
    {
-    "data": "2026-12-30",
+    "data": "2026-12-31",
     "idrogeologico": 0,
     "idraulico": 0,
     "temporali": 0
@@ -21,18 +21,25 @@
  },
  "meteoalarm": [
   {
-   "tipo": "Fog",
-   "evento": "Giallo Nebbia Allerta",
-   "livello": 1,
-   "inizio": "2026-12-29T19:00:00+01:00",
-   "fine": "2026-12-31T23:59:00+01:00"
+   "tipo": "Wind",
+   "evento": "Arancione Vento Allerta",
+   "livello": 2,
+   "inizio": "2027-01-01T19:00:00+01:00",
+   "fine": "2027-01-01T23:59:00+01:00"
   },
   {
-   "tipo": "Fog",
-   "evento": "Giallo Nebbia Allerta",
+   "tipo": "Wind",
+   "evento": "Giallo Vento Allerta",
    "livello": 1,
    "inizio": "2026-12-31T07:00:00+01:00",
-   "fine": "2026-12-31T12:59:00+01:00"
+   "fine": "2026-12-31T18:59:00+01:00"
+  },
+  {
+   "tipo": "Snow-ice",
+   "evento": "Giallo Neve-ghiaccio Allerta",
+   "livello": 1,
+   "inizio": "2027-01-01T13:00:00+01:00",
+   "fine": "2027-01-01T23:59:00+01:00"
   }
  ]
 }

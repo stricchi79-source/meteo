@@ -3,16 +3,16 @@
  "fonti": "Protezione Civile (Bollettino di criticità) · MeteoAlarm · CC BY 4.0",
  "protezione_civile": {
   "zona": "Belbo e Bormida",
-  "bollettino": "Bollettino del 30 dicembre 2026 ore 14:13",
+  "bollettino": "Bollettino del 31 dicembre 2026 ore 14:10",
   "giorni": [
    {
-    "data": "2026-12-30",
+    "data": "2026-12-31",
     "idrogeologico": 0,
     "idraulico": 0,
     "temporali": 0
    },
    {
-    "data": "2026-12-31",
+    "data": "2027-01-01",
     "idrogeologico": 0,
     "idraulico": 0,
     "temporali": 0
@@ -21,25 +21,39 @@
  },
  "meteoalarm": [
   {
+   "tipo": "Snow-ice",
+   "evento": "Arancione Neve-ghiaccio Allerta",
+   "livello": 2,
+   "inizio": "2027-01-01T00:00:00+01:00",
+   "fine": "2027-01-02T06:59:00+01:00"
+  },
+  {
    "tipo": "Wind",
    "evento": "Arancione Vento Allerta",
    "livello": 2,
    "inizio": "2027-01-01T19:00:00+01:00",
-   "fine": "2027-01-01T23:59:00+01:00"
+   "fine": "2027-01-02T00:59:00+01:00"
+  },
+  {
+   "tipo": "Wind",
+   "evento": "Arancione Vento Allerta",
+   "livello": 2,
+   "inizio": "2027-01-02T02:00:00+01:00",
+   "fine": "2027-01-02T13:59:00+01:00"
   },
   {
    "tipo": "Wind",
    "evento": "Giallo Vento Allerta",
    "livello": 1,
-   "inizio": "2026-12-31T07:00:00+01:00",
-   "fine": "2026-12-31T18:59:00+01:00"
+   "inizio": "2026-12-31T13:00:00+01:00",
+   "fine": "2027-01-01T18:59:00+01:00"
   },
   {
    "tipo": "Snow-ice",
    "evento": "Giallo Neve-ghiaccio Allerta",
    "livello": 1,
-   "inizio": "2027-01-01T13:00:00+01:00",
-   "fine": "2027-01-01T23:59:00+01:00"
+   "inizio": "2027-01-02T01:00:00+01:00",
+   "fine": "2027-01-02T18:59:00+01:00"
   }
  ]
 }

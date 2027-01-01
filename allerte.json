@@ -24,7 +24,7 @@
    "tipo": "Snow-ice",
    "evento": "Arancione Neve-ghiaccio Allerta",
    "livello": 2,
-   "inizio": "2027-01-01T00:00:00+01:00",
+   "inizio": "2027-01-01T10:00:00+01:00",
    "fine": "2027-01-02T06:59:00+01:00"
   },
   {
@@ -32,27 +32,13 @@
    "evento": "Arancione Vento Allerta",
    "livello": 2,
    "inizio": "2027-01-01T19:00:00+01:00",
-   "fine": "2027-01-02T00:59:00+01:00"
-  },
-  {
-   "tipo": "Wind",
-   "evento": "Arancione Vento Allerta",
-   "livello": 2,
-   "inizio": "2027-01-02T02:00:00+01:00",
-   "fine": "2027-01-02T13:59:00+01:00"
-  },
-  {
-   "tipo": "Wind",
-   "evento": "Giallo Vento Allerta",
-   "livello": 1,
-   "inizio": "2026-12-31T13:00:00+01:00",
-   "fine": "2027-01-01T18:59:00+01:00"
+   "fine": "2027-01-02T06:59:00+01:00"
   },
   {
    "tipo": "Snow-ice",
    "evento": "Giallo Neve-ghiaccio Allerta",
    "livello": 1,
-   "inizio": "2027-01-02T01:00:00+01:00",
+   "inizio": "2027-01-02T07:00:00+01:00",
    "fine": "2027-01-02T18:59:00+01:00"
   }
  ]

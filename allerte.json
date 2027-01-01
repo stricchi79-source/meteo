@@ -3,16 +3,16 @@
  "fonti": "Protezione Civile (Bollettino di criticità) · MeteoAlarm · CC BY 4.0",
  "protezione_civile": {
   "zona": "Belbo e Bormida",
-  "bollettino": "Bollettino del 31 dicembre 2026 ore 14:10",
+  "bollettino": "Bollettino del 01 gennaio 2027 ore 15:46",
   "giorni": [
    {
-    "data": "2026-12-31",
+    "data": "2027-01-01",
     "idrogeologico": 0,
     "idraulico": 0,
     "temporali": 0
    },
    {
-    "data": "2027-01-01",
+    "data": "2027-01-02",
     "idrogeologico": 0,
     "idraulico": 0,
     "temporali": 0

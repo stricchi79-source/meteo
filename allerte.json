@@ -3,16 +3,16 @@
  "fonti": "Protezione Civile (Bollettino di criticità) · MeteoAlarm · CC BY 4.0",
  "protezione_civile": {
   "zona": "Belbo e Bormida",
-  "bollettino": "Bollettino del 01 gennaio 2027 ore 15:46",
+  "bollettino": "Bollettino del 02 gennaio 2027 ore 15:54",
   "giorni": [
    {
-    "data": "2027-01-01",
+    "data": "2027-01-02",
     "idrogeologico": 0,
     "idraulico": 0,
     "temporali": 0
    },
    {
-    "data": "2027-01-02",
+    "data": "2027-01-03",
     "idrogeologico": 0,
     "idraulico": 0,
     "temporali": 0
@@ -24,8 +24,15 @@
    "tipo": "Snow-ice",
    "evento": "Giallo Neve-ghiaccio Allerta",
    "livello": 1,
-   "inizio": "2027-01-02T07:00:00+01:00",
+   "inizio": "2027-01-02T09:00:00+01:00",
    "fine": "2027-01-02T18:59:00+01:00"
+  },
+  {
+   "tipo": "Wind",
+   "evento": "Giallo Vento Allerta",
+   "livello": 1,
+   "inizio": "2027-01-02T10:00:00+01:00",
+   "fine": "2027-01-03T00:59:00+01:00"
   }
  ]
 }

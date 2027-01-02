@@ -21,13 +21,6 @@
  },
  "meteoalarm": [
   {
-   "tipo": "Snow-ice",
-   "evento": "Giallo Neve-ghiaccio Allerta",
-   "livello": 1,
-   "inizio": "2027-01-02T09:00:00+01:00",
-   "fine": "2027-01-02T18:59:00+01:00"
-  },
-  {
    "tipo": "Wind",
    "evento": "Giallo Vento Allerta",
    "livello": 1,
